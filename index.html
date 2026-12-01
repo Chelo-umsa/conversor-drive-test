@@ -198,7 +198,7 @@ $('thr').innerHTML = CLASSES.map((c,i)=>{
   return `<tr><td><span class="sw" style="background:${c.c}"></span>${c.k.slice(2)}</td><td class="num">${f('4G')}</td><td class="num">${f('3G')}</td><td class="num">${f('2G')}</td></tr>`;}).join('');
 
 function sample(){ // recorrido sintético en La Paz, solo para mostrar la herramienta
-  const p=[]; let lat=-16.5172, lon=-68.1377;
+  const p=[]; let lat=-16.4958, lon=-68.1336; // punto de partida genérico: Plaza Murillo
   for(let i=0;i<180;i++){ lat+= -0.00012+0.00005*Math.sin(i/9); lon+= 0.00011*Math.cos(i/23);
     const lev=Math.round(-86+17*Math.sin(i/14)+5*Math.sin(i*1.7)); const tech=(i>118&&i<128)?'3G':'4G';
     const h=18+Math.floor(i*2/60), m=(28+Math.floor(i*2/60))%60;
